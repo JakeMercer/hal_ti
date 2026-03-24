@@ -1,0 +1,12 @@
+# SPDX-License-Identifier: Apache-2.0
+
+config HAL_TI_TIVAWARE
+	bool "TI TivaWare driverlib"
+	default y if SOC_FAMILY_TI_TIVA
+	help
+	  Enable TI TivaWare sources from the hal_ti module.
+
+config HAL_TI_TIVAWARE_PART
+	string "TivaWare part define"
+	help
+	  Part define used by TivaWare headers, for example PART_TM4C123GH6PM.
